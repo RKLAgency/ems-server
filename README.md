@@ -34,20 +34,14 @@
 - [Yarn](https://classic.yarnpkg.com/lang/en/docs/install/#windows-stable)
 - [PostgreSQL](https://www.postgresql.org/) >= 14 (chỉ khi tự host dữ liệu)
 
-### **2️⃣ Clone dự án**
 
-```bash
-git clone https://github.com/WuanDuc/edutech.git
-cd edutech/be
-```
-
-### **3️⃣ Cài đặt dependencies**
+### **2️⃣ Cài đặt dependencies**
 
 ```bash
 yarn install
 ```
 
-### **4️⃣ Cấu hình môi trường**
+### **3️⃣ Cấu hình môi trường**
 
 Tạo file `.env` từ template có sẵn:
 
@@ -79,7 +73,7 @@ APP_EMAIL_PASSWORD=
 > - Nếu triển khai gửi mail qua Gmail, hãy dùng App Password và bật xác thực 2 lớp.
 > - Khi sử dụng cơ sở dữ liệu từ xa, đảm bảo firewall cho phép kết nối từ server.
 
-### **5️⃣ Khởi chạy ứng dụng**
+### **4️⃣ Khởi chạy ứng dụng**
 
 #### 👉 Chạy ở chế độ development
 
